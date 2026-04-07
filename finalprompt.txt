@@ -1,0 +1,22 @@
+build a RAG chatbot application with the following features:
+
+User should be able to upload a document (150 to 250+ pages),
+The chatbot should perform preprocessing i.e chunking and embedding,
+And the chatbot should be able to answer questions asked by the user based on the document,
+and once if the llm model reaches the token limit/quota user should be notified and automatically switch to other llm model using env variables.
+
+Tech stack:
+Python (fastapi) backend,
+react, VIte frontend.
+Frameworks:
+LangChain (for RAG pipeline)
+Vector Database:
+FAISS (local storage)
+LLM Providers:
+groq - primary
+gemini - fallback
+
+and use any of the faster pdf parsing and embedding libraries.
+also implement error handling.
+
+before proceeding with the actual code create an implementation plan with folder structure, flow and architecture.
