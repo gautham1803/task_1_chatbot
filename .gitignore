@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Vector Stores & Uploads
+vector_store/
+uploads/
+*.faiss
+*.pkl
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+prompt
+finalprompt.txt
+task.md
+implementation_plan.md
+walkthrough.md
